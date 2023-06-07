@@ -1,1 +1,5 @@
-Welcome to the dev-notes wiki!
+IDE Editing settings
+Eclipse
+IntelliJ Idea
+VS Code
+Notepad++
