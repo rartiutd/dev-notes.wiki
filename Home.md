@@ -1,5 +1,5 @@
 ### IDE Editing settings
 * Eclipse
 * IntelliJ Idea
-* VS Code
+* [VS Code]()
 * Notepad++
